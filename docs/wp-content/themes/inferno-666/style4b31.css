@@ -174,21 +174,9 @@ blockquote {
 
 
 /* Gestione Bordi e Badge Dinamici (Tassonomia Inferno) */
-.border-giallo { border-left: 5px solid #ffcc00; padding-left: 15px; }
-.text-giallo { color: #ffcc00; }
-.bg-giallo { background-color: #ffcc00; color: #000; }
-
-.border-arancione { border-left: 5px solid #ff5500; padding-left: 15px; }
-.text-arancione { color: #ff5500; }
-.bg-arancione { background-color: #ff5500; color: #fff; }
-
-.border-rosso { border-left: 5px solid #ff0033; padding-left: 15px; }
-.text-rosso { color: #ff0033; }
-.bg-rosso { background-color: #ff0033; color: #fff; }
-
-.border-cyan { border-left: 5px solid #00ffcc; padding-left: 15px; }
-.text-cyan { color: #00ffcc; }
-.bg-cyan { background-color: #00ffcc; color: #000; }
+/* Le classi .border-*, .text-* e .bg-* sono generate automaticamente dalla palette
+   in functions.php -> jdw_inferno_palette(), configurabile dalle Categorie in admin.
+   Per aggiungere colori: aggiungere una voce alla palette, senza toccare questo CSS. */
 
 /* Stile del Badge Versione */
 .pacchetto-badge {
@@ -606,10 +594,7 @@ letter-spacing: 1px;
 }
 
 /* Forzatura colore testo sui background della tassonomia */
-.bg-arancione { background-color: #ff5500 !important; color: #ffffff !important; }
-.bg-rosso      { background-color: #ff0033 !important; color: #ffffff !important; }
-.bg-cyan       { background-color: #00ffcc !important; color: #000000 !important; }
-.bg-giallo     { background-color: #ffcc00 !important; color: #000000 !important; }
+/* Generata da jdw_inferno_palette() in functions.php (vedi nota sopra) */
 
 
 .jdw-btn:hover {
